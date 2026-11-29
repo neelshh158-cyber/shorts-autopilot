@@ -1,16 +1,10 @@
 {
   "categories": {
-    "bollywood_cricket": {
-      "videos": 9,
-      "avgViews": 130,
-      "avgViewPct": 48.6,
-      "score": 0.472
-    },
     "animals": {
       "videos": 19,
-      "avgViews": 543,
+      "avgViews": 544,
       "avgViewPct": 53.5,
-      "score": 1.44
+      "score": 1.443
     },
     "trending": {
       "videos": 7,
@@ -22,7 +16,13 @@
       "videos": 7,
       "avgViews": 494,
       "avgViewPct": 55.3,
-      "score": 1.274
+      "score": 1.275
+    },
+    "bollywood_cricket": {
+      "videos": 8,
+      "avgViews": 141,
+      "avgViewPct": 52.3,
+      "score": 0.509
     },
     "mystery": {
       "videos": 7,
@@ -38,9 +38,9 @@
     },
     "psychology": {
       "videos": 5,
-      "avgViews": 131,
+      "avgViews": 132,
       "avgViewPct": 59.1,
-      "score": 0.541
+      "score": 0.543
     },
     "history": {
       "videos": 2,
@@ -53,38 +53,44 @@
       "avgViews": 6,
       "avgViewPct": 99.7,
       "score": 0.672
+    },
+    "ai_tech": {
+      "videos": 1,
+      "avgViews": 9,
+      "avgViewPct": null,
+      "score": 0.675
     }
   },
   "formats": {
-    "story": {
-      "videos": 18,
-      "avgViews": 510,
-      "avgViewPct": 49.1,
-      "score": 1.355
-    },
     "relatable_funny": {
-      "videos": 14,
-      "avgViews": 275,
+      "videos": 15,
+      "avgViews": 261,
       "avgViewPct": 46.1,
-      "score": 0.785
+      "score": 0.748
+    },
+    "story": {
+      "videos": 17,
+      "avgViews": 534,
+      "avgViewPct": 50.7,
+      "score": 1.414
     },
     "trick": {
       "videos": 9,
       "avgViews": 363,
       "avgViewPct": 52.1,
-      "score": 0.995
+      "score": 0.996
     },
     "did_you_know": {
       "videos": 9,
-      "avgViews": 205,
+      "avgViews": 206,
       "avgViewPct": 55.8,
-      "score": 0.641
+      "score": 0.643
     },
     "top3": {
       "videos": 9,
-      "avgViews": 420,
+      "avgViews": 421,
       "avgViewPct": 57.4,
-      "score": 1.121
+      "score": 1.125
     },
     "myth_bust": {
       "videos": 1,
@@ -94,5 +100,5 @@
     }
   },
   "videosCounted": 60,
-  "updatedAt": "2026-11-29T10:50:47.718Z"
+  "updatedAt": "2026-11-29T16:27:10.887Z"
 }
