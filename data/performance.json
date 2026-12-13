@@ -1,11 +1,5 @@
 {
   "categories": {
-    "money": {
-      "videos": 3,
-      "avgViews": 63,
-      "avgViewPct": 48.5,
-      "score": 0.506
-    },
     "animals": {
       "videos": 12,
       "avgViews": 576,
@@ -16,7 +10,7 @@
       "videos": 7,
       "avgViews": 404,
       "avgViewPct": 42.4,
-      "score": 1.097
+      "score": 1.099
     },
     "mystery": {
       "videos": 12,
@@ -31,10 +25,10 @@
       "score": 0.944
     },
     "trending": {
-      "videos": 4,
-      "avgViews": 67,
+      "videos": 5,
+      "avgViews": 54,
       "avgViewPct": 80.9,
-      "score": 0.457
+      "score": 0.392
     },
     "history": {
       "videos": 4,
@@ -46,7 +40,7 @@
       "videos": 7,
       "avgViews": 301,
       "avgViewPct": 57.3,
-      "score": 0.875
+      "score": 0.876
     },
     "ai_tech": {
       "videos": 2,
@@ -59,26 +53,26 @@
       "avgViews": 58,
       "avgViewPct": 31.6,
       "score": 0.721
+    },
+    "money": {
+      "videos": 2,
+      "avgViews": 92,
+      "avgViewPct": 22.9,
+      "score": 0.628
     }
   },
   "formats": {
-    "myth_bust": {
-      "videos": 10,
-      "avgViews": 243,
-      "avgViewPct": 46.8,
-      "score": 0.732
-    },
     "story": {
-      "videos": 18,
-      "avgViews": 463,
+      "videos": 19,
+      "avgViews": 439,
       "avgViewPct": 59.4,
-      "score": 1.261
+      "score": 1.201
     },
     "top3": {
       "videos": 11,
       "avgViews": 358,
       "avgViewPct": 48.6,
-      "score": 0.998
+      "score": 0.999
     },
     "relatable_funny": {
       "videos": 11,
@@ -90,7 +84,13 @@
       "videos": 5,
       "avgViews": 190,
       "avgViewPct": 70,
-      "score": 0.665
+      "score": 0.664
+    },
+    "myth_bust": {
+      "videos": 9,
+      "avgViews": 270,
+      "avgViewPct": 39.2,
+      "score": 0.797
     },
     "trick": {
       "videos": 5,
@@ -100,5 +100,5 @@
     }
   },
   "videosCounted": 60,
-  "updatedAt": "2026-12-13T05:19:48.131Z"
+  "updatedAt": "2026-12-13T16:30:16.576Z"
 }
