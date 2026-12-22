@@ -1,104 +1,104 @@
 {
   "categories": {
-    "animals": {
-      "videos": 15,
-      "avgViews": 450,
-      "avgViewPct": 51.4,
-      "score": 1.587
-    },
     "trending": {
       "videos": 6,
       "avgViews": 215,
       "avgViewPct": 72.5,
-      "score": 0.848
+      "score": 0.884
     },
     "bollywood_cricket": {
       "videos": 8,
       "avgViews": 137,
       "avgViewPct": 39.4,
-      "score": 0.606
+      "score": 0.631
     },
     "history": {
       "videos": 2,
       "avgViews": 139,
       "avgViewPct": 58.1,
-      "score": 0.756
+      "score": 0.772
     },
     "psychology": {
       "videos": 7,
       "avgViews": 341,
       "avgViewPct": 55.3,
-      "score": 1.204
+      "score": 1.265
     },
     "india": {
       "videos": 7,
-      "avgViews": 318,
+      "avgViews": 321,
       "avgViewPct": 41.2,
-      "score": 1.138
+      "score": 1.202
     },
     "mystery": {
       "videos": 9,
       "avgViews": 198,
       "avgViewPct": 50.2,
-      "score": 0.781
+      "score": 0.818
+    },
+    "animals": {
+      "videos": 15,
+      "avgViews": 386,
+      "avgViewPct": 50.3,
+      "score": 1.457
     },
     "money": {
       "videos": 4,
       "avgViews": 48,
       "avgViewPct": 20.3,
-      "score": 0.452
+      "score": 0.46
     },
     "ai_tech": {
       "videos": 1,
       "avgViews": 177,
       "avgViewPct": 25.7,
-      "score": 0.885
+      "score": 0.898
     },
     "science": {
       "videos": 1,
-      "avgViews": 28,
+      "avgViews": 29,
       "avgViewPct": null,
-      "score": 0.701
+      "score": 0.705
     }
   },
   "formats": {
-    "relatable_funny": {
-      "videos": 16,
-      "avgViews": 361,
-      "avgViewPct": 51.9,
-      "score": 1.297
-    },
     "trick": {
       "videos": 3,
       "avgViews": 75,
       "avgViewPct": 29.6,
-      "score": 0.567
+      "score": 0.577
     },
     "story": {
       "videos": 16,
       "avgViews": 245,
       "avgViewPct": 58.6,
-      "score": 0.918
+      "score": 0.968
     },
     "did_you_know": {
       "videos": 5,
       "avgViews": 90,
       "avgViewPct": 51.8,
-      "score": 0.523
+      "score": 0.537
+    },
+    "relatable_funny": {
+      "videos": 15,
+      "avgViews": 315,
+      "avgViewPct": 50.9,
+      "score": 1.209
     },
     "top3": {
-      "videos": 10,
-      "avgViews": 313,
+      "videos": 11,
+      "avgViews": 291,
       "avgViewPct": 41.5,
-      "score": 1.133
+      "score": 1.122
     },
     "myth_bust": {
       "videos": 10,
-      "avgViews": 271,
+      "avgViews": 275,
       "avgViewPct": 39.7,
-      "score": 1.002
+      "score": 1.066
     }
   },
   "videosCounted": 60,
-  "updatedAt": "2026-12-22T15:13:30.973Z"
+  "updatedAt": "2026-12-22T19:58:47.868Z"
 }
