@@ -1,16 +1,10 @@
 {
   "categories": {
-    "money": {
-      "videos": 5,
-      "avgViews": 5,
-      "avgViewPct": 11.7,
-      "score": 0.309
-    },
     "animals": {
-      "videos": 17,
-      "avgViews": 263,
+      "videos": 18,
+      "avgViews": 249,
       "avgViewPct": 47.9,
-      "score": 1.659
+      "score": 1.579
     },
     "psychology": {
       "videos": 6,
@@ -28,7 +22,7 @@
       "videos": 5,
       "avgViews": 133,
       "avgViewPct": 53.7,
-      "score": 0.912
+      "score": 0.913
     },
     "bollywood_cricket": {
       "videos": 6,
@@ -40,13 +34,19 @@
       "videos": 9,
       "avgViews": 126,
       "avgViewPct": 48.4,
-      "score": 0.863
+      "score": 0.862
     },
     "trending": {
       "videos": 7,
       "avgViews": 165,
       "avgViewPct": 47.8,
-      "score": 1.072
+      "score": 1.071
+    },
+    "money": {
+      "videos": 4,
+      "avgViews": 5,
+      "avgViewPct": 17.6,
+      "score": 0.356
     },
     "science": {
       "videos": 2,
@@ -62,43 +62,43 @@
     }
   },
   "formats": {
-    "trick": {
-      "videos": 2,
-      "avgViews": 66,
-      "avgViewPct": 25.4,
-      "score": 0.716
-    },
     "story": {
       "videos": 15,
       "avgViews": 124,
       "avgViewPct": 39.3,
-      "score": 0.841
+      "score": 0.839
     },
     "did_you_know": {
       "videos": 5,
       "avgViews": 92,
       "avgViewPct": 58.4,
-      "score": 0.722
+      "score": 0.721
     },
     "myth_bust": {
       "videos": 13,
       "avgViews": 218,
       "avgViewPct": 43.3,
-      "score": 1.38
+      "score": 1.379
     },
     "top3": {
-      "videos": 12,
-      "avgViews": 219,
+      "videos": 13,
+      "avgViews": 203,
       "avgViewPct": 38.7,
-      "score": 1.383
+      "score": 1.295
     },
     "relatable_funny": {
       "videos": 13,
       "avgViews": 90,
       "avgViewPct": 48.7,
       "score": 0.649
+    },
+    "trick": {
+      "videos": 1,
+      "avgViews": 127,
+      "avgViewPct": 50.9,
+      "score": 0.946
     }
   },
   "videosCounted": 60,
-  "updatedAt": "2026-12-29T09:54:12.545Z"
+  "updatedAt": "2026-12-29T15:55:08.834Z"
 }
